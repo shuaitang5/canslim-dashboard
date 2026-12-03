@@ -663,5 +663,12 @@
     "industry": "Information Technology Services",
     "sector": "Technology",
     "blurb": "Grid Dynamics Holdings, Inc., together with its subsidiaries, provides enterprise artificial intelligence and digital transformation services in North America, Europe, and internationally."
+  },
+  "LFST": {
+    "ticker": "LFST",
+    "name": "LifeStance Health Group, Inc.",
+    "industry": "Medical Care Facilities",
+    "sector": "Healthcare",
+    "blurb": "LifeStance Health Group, Inc., through its subsidiaries, provides outpatient mental health services to children, adolescents, adults, and geriatrics in the United States. The company offers patients a multidisciplinary suite of mental health services, psychiatric evaluations and treatment, psychological, and neurops\u2026"
   }
 }

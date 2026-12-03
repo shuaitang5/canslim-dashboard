@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-02",
     "2026-11-30",
     "2026-11-27",
     "2026-11-25",
@@ -124,6 +125,49 @@
     "2026-05-10"
   ],
   "reports": {
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-02_170841/",
+      "regime": "UPTREND",
+      "full_matches_total": 5,
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "SN",
+          "score": 0.99,
+          "gates": "CANSLIM",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "GDYN",
+          "score": 0.95,
+          "gates": "CANSLIM",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "LFST",
+          "score": 0.94,
+          "gates": "CANSLIM",
+          "ad": "C"
+        },
+        {
+          "rank": 4,
+          "ticker": "PLMR",
+          "score": 0.93,
+          "gates": "CANSLIM",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "VIK",
+          "score": 0.9,
+          "gates": "CANSLIM",
+          "ad": "A"
+        }
+      ]
+    },
     "2026-11-30": {
       "date": "2026-11-30",
       "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-11-30_030316/",
@@ -9403,6 +9447,13 @@
       "industry": "Information Technology Services",
       "sector": "Technology",
       "blurb": "Grid Dynamics Holdings, Inc., together with its subsidiaries, provides enterprise artificial intelligence and digital transformation services in North America, Europe, and internationally."
+    },
+    "LFST": {
+      "ticker": "LFST",
+      "name": "LifeStance Health Group, Inc.",
+      "industry": "Medical Care Facilities",
+      "sector": "Healthcare",
+      "blurb": "LifeStance Health Group, Inc., through its subsidiaries, provides outpatient mental health services to children, adolescents, adults, and geriatrics in the United States. The company offers patients a multidisciplinary suite of mental health services, psychiatric evaluations and treatment, psychological, and neurops\u2026"
     }
   }
 }
