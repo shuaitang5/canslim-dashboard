@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -131,6 +132,84 @@
     "2026-05-10"
   ],
   "reports": {
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-12_113920/",
+      "regime": "CAUTION",
+      "full_matches_total": 10,
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.88,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "AER",
+          "score": 0.87,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.87,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "SN",
+          "score": 0.86,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "TRGP",
+          "score": 0.84,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 6,
+          "ticker": "ATI",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
+          "ticker": "PLMR",
+          "score": 0.82,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 8,
+          "ticker": "VIRT",
+          "score": 0.82,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 9,
+          "ticker": "PD",
+          "score": 0.81,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 10,
+          "ticker": "VSTS",
+          "score": 0.74,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ]
+    },
     "2026-12-11": {
       "date": "2026-12-11",
       "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-11_111709/",
@@ -9788,6 +9867,20 @@
       "industry": "Medical Care Facilities",
       "sector": "Healthcare",
       "blurb": "LifeStance Health Group, Inc., through its subsidiaries, provides outpatient mental health services to children, adolescents, adults, and geriatrics in the United States. The company offers patients a multidisciplinary suite of mental health services, psychiatric evaluations and treatment, psychological, and neurops\u2026"
+    },
+    "PD": {
+      "ticker": "PD",
+      "name": "PagerDuty, Inc.",
+      "industry": "Software - Application",
+      "sector": "Technology",
+      "blurb": "PagerDuty, Inc. engages in the operation of a digital operations management platform in the United States and internationally."
+    },
+    "VSTS": {
+      "ticker": "VSTS",
+      "name": "Vestis Corporation",
+      "industry": "Rental & Leasing Services",
+      "sector": "Industrials",
+      "blurb": "Vestis Corporation provides uniform rentals and workplace supplies in the United States and Canada. Its products include uniform options, such as shirts, pants, outerwear, gowns, scrubs, visibility garments, particulate-free garments, and flame-resistant garments, as well as shoes and accessories; and workplace supp\u2026"
     }
   }
 }
