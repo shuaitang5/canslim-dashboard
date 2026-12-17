@@ -1,6 +1,6 @@
 {
   "dates": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -133,32 +133,32 @@
     "2026-05-10"
   ],
   "reports": {
-    "2026-12-16": {
-      "date": "2026-12-16",
-      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-16_094057/",
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-17_020034/",
       "regime": "CAUTION",
-      "full_matches_total": 5,
+      "full_matches_total": 7,
       "full_matches": [
         {
           "rank": 1,
           "ticker": "ATEN",
-          "score": 0.87,
+          "score": 0.88,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 2,
-          "ticker": "ATI",
-          "score": 0.84,
-          "gates": "CANSLIm",
-          "ad": "C"
-        },
-        {
-          "rank": 3,
           "ticker": "GDYN",
           "score": 0.84,
           "gates": "CANSLIm",
           "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "IRDM",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "B"
         },
         {
           "rank": 4,
@@ -169,8 +169,22 @@
         },
         {
           "rank": 5,
+          "ticker": "ATI",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 6,
+          "ticker": "PD",
+          "score": 0.82,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
           "ticker": "VSTS",
-          "score": 0.74,
+          "score": 0.73,
           "gates": "CANSLIm",
           "ad": "A"
         }
@@ -9925,6 +9939,13 @@
       "industry": "Rental & Leasing Services",
       "sector": "Industrials",
       "blurb": "Vestis Corporation provides uniform rentals and workplace supplies in the United States and Canada. Its products include uniform options, such as shirts, pants, outerwear, gowns, scrubs, visibility garments, particulate-free garments, and flame-resistant garments, as well as shoes and accessories; and workplace supp\u2026"
+    },
+    "IRDM": {
+      "ticker": "IRDM",
+      "name": "Iridium Communications Inc.",
+      "industry": "Telecom Services",
+      "sector": "Communication Services",
+      "blurb": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses, the United States and foreign governments, non-governmental organizations, and consumers in the United States, Canada, and internationally."
     }
   }
 }
