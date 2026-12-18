@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-14",
     "2026-12-11",
@@ -133,6 +134,70 @@
     "2026-05-10"
   ],
   "reports": {
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-18_010737/",
+      "regime": "CAUTION",
+      "full_matches_total": 8,
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.9,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "AER",
+          "score": 0.84,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "IRDM",
+          "score": 0.84,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "ATI",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 5,
+          "ticker": "GDYN",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "PLMR",
+          "score": 0.82,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 7,
+          "ticker": "PD",
+          "score": 0.81,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 8,
+          "ticker": "VSTS",
+          "score": 0.73,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ]
+    },
     "2026-12-17": {
       "date": "2026-12-17",
       "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-17_020034/",
