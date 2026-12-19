@@ -691,5 +691,12 @@
     "industry": "Telecom Services",
     "sector": "Communication Services",
     "blurb": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses, the United States and foreign governments, non-governmental organizations, and consumers in the United States, Canada, and internationally."
+  },
+  "IDT": {
+    "ticker": "IDT",
+    "name": "IDT Corporation",
+    "industry": "Telecom Services",
+    "sector": "Communication Services",
+    "blurb": "IDT Corporation, together with its subsidiaries, provides fintech and communications solutions in the United States, the United Kingdom, and internationally. It operates in four segments: National Retail Solutions, Fintech, Net2phone, and Traditional Communications."
   }
 }
