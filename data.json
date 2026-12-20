@@ -1,6 +1,6 @@
 {
   "dates": [
-    "2026-12-19",
+    "2026-12-20",
     "2026-12-18",
     "2026-12-17",
     "2026-12-14",
@@ -135,9 +135,9 @@
     "2026-05-10"
   ],
   "reports": {
-    "2026-12-19": {
-      "date": "2026-12-19",
-      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-19_005908/",
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-20_001842/",
       "regime": "CAUTION",
       "full_matches_total": 8,
       "full_matches": [
@@ -160,35 +160,35 @@
           "ticker": "IDT",
           "score": 0.85,
           "gates": "CANSLIm",
-          "ad": "B"
+          "ad": "A"
         },
         {
           "rank": 4,
           "ticker": "GDYN",
-          "score": 0.84,
+          "score": 0.85,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 5,
           "ticker": "PLMR",
-          "score": 0.83,
+          "score": 0.84,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 6,
           "ticker": "PD",
-          "score": 0.79,
+          "score": 0.8,
           "gates": "CANSLIm",
           "ad": "C"
         },
         {
           "rank": 7,
-          "ticker": "VIRT",
+          "ticker": "YOU",
           "score": 0.79,
-          "gates": "CAnSLIm",
-          "ad": "D"
+          "gates": "CANSLIm",
+          "ad": "A"
         },
         {
           "rank": 8,
