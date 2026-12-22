@@ -698,5 +698,12 @@
     "industry": "Telecom Services",
     "sector": "Communication Services",
     "blurb": "IDT Corporation, together with its subsidiaries, provides fintech and communications solutions in the United States, the United Kingdom, and internationally. It operates in four segments: National Retail Solutions, Fintech, Net2phone, and Traditional Communications."
+  },
+  "APPN": {
+    "ticker": "APPN",
+    "name": "Appian Corporation",
+    "industry": "Software - Infrastructure",
+    "sector": "Technology",
+    "blurb": "Appian Corporation operates as a software company in the United States, Australia, Canada, France, Germany, India, Italy, Japan, Mexico, the Netherlands, Portugal, Singapore, Spain, Sweden, Switzerland, the United Kingdom, and internationally."
   }
 }
