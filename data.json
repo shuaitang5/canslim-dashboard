@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-27",
     "2026-12-25",
@@ -140,6 +141,56 @@
     "2026-05-10"
   ],
   "reports": {
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-31_020417/",
+      "regime": "CAUTION",
+      "full_matches_total": 6,
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.91,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "YOU",
+          "score": 0.86,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.84,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "AVAH",
+          "score": 0.79,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 5,
+          "ticker": "VSTS",
+          "score": 0.73,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "KNSA",
+          "score": 0.68,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ]
+    },
     "2026-12-30": {
       "date": "2026-12-30",
       "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-30_022154/",
@@ -10401,6 +10452,13 @@
       "industry": "Software - Infrastructure",
       "sector": "Technology",
       "blurb": "Appian Corporation operates as a software company in the United States, Australia, Canada, France, Germany, India, Italy, Japan, Mexico, the Netherlands, Portugal, Singapore, Spain, Sweden, Switzerland, the United Kingdom, and internationally."
+    },
+    "KNSA": {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International, plc",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "sector": "Healthcare",
+      "blurb": "Kiniksa Pharmaceuticals International, plc, a biopharmaceutical company, develops and commercializes medical therapies in the United States, the United Kingdom, and internationally."
     }
   }
 }

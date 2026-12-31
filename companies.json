@@ -705,5 +705,12 @@
     "industry": "Software - Infrastructure",
     "sector": "Technology",
     "blurb": "Appian Corporation operates as a software company in the United States, Australia, Canada, France, Germany, India, Italy, Japan, Mexico, the Netherlands, Portugal, Singapore, Spain, Sweden, Switzerland, the United Kingdom, and internationally."
+  },
+  "KNSA": {
+    "ticker": "KNSA",
+    "name": "Kiniksa Pharmaceuticals International, plc",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "sector": "Healthcare",
+    "blurb": "Kiniksa Pharmaceuticals International, plc, a biopharmaceutical company, develops and commercializes medical therapies in the United States, the United Kingdom, and internationally."
   }
 }
