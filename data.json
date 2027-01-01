@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-27",
@@ -141,6 +142,63 @@
     "2026-05-10"
   ],
   "reports": {
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2027-01-01_022105/",
+      "regime": "CAUTION",
+      "full_matches_total": 7,
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.91,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "CMBT",
+          "score": 0.87,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.84,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "YOU",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "IDT",
+          "score": 0.83,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 6,
+          "ticker": "AVAH",
+          "score": 0.82,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
+          "ticker": "VSTS",
+          "score": 0.72,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ]
+    },
     "2026-12-31": {
       "date": "2026-12-31",
       "source_url": "https://shuaitang5.github.io/canslim-scanner/runs/2026-12-31_020417/",
